@@ -43,7 +43,6 @@ export default function App() {
   const depensesAffichees =
     filtre === 'Toutes'? depenses: depenses.filter((d) => !d.validee);
 
-  // Réinitialiser le formulaire
   function reinitialiserFormulaire() {
   setLibelleSaisie('');
   setMontantSaisie('');
